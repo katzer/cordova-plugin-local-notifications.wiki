@@ -1,6 +1,6 @@
 The plugin can be installed via [Command-Line Interface][CLI]. Its also published on [PhoneGap Build][PGB] and Cordova's [Plugin Registry][CPR].
 
-### Local Environment
+## Local Environment
 Requires setup and maintenance of your mobile development environment and different toolchains for each platform provider. This pre-installation is necessary regardless of whether you do the majority of your work in the SDK or use the CLI for your build cycle.
 
 Use the following command to always use the latest version of the plugin:
@@ -16,7 +16,7 @@ or to install a custom version use the optional _--searchpath_ flag:
 cordova plugin add de.appplant.cordova.plugin.local-notification --searchpath path
 ```
 
-### PhoneGap Build
+## PhoneGap Build
 Local development involves installing and maintaining multiple native SDKs as well as the Cordova/PhoneGap SDK. PhoneGap Build takes this headache away! Its a cloud service for compiling PhoneGap applications.
 
 Add the following xml to your config.xml to always use the latest version of this plugin:
@@ -35,7 +35,7 @@ Use the following command to remove the plugin from your project:
 cordova plugin rm de.appplant.cordova.plugin.local-notification
 ```
 
-### Dependencies
+## Dependencies
 - [org.apache.cordova.device][device_plugin] *(since v0.6.0)*
 
 Cordova does care about them if they are missing.
