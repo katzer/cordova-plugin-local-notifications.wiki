@@ -1,4 +1,3 @@
-# Installation
 The plugin can be installed via [Command-Line Interface][CLI]. Its also published on [PhoneGap Build][PGB] and Cordova's [Plugin Registry][CPR].
 
 ### Local Environment
