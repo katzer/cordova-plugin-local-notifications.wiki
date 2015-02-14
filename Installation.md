@@ -29,7 +29,7 @@ or to use an specific version:
 ```
 More information can be found [here][PGB_plugin].
 
-### Removing the Plugin
+## Removing the Plugin
 Use the following command to remove the plugin from your project:
 ```
 cordova plugin rm de.appplant.cordova.plugin.local-notification
