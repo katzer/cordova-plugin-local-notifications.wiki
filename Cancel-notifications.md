@@ -1,4 +1,4 @@
-Cancelation of notifications are possible as long as they haven't been triggered or if they have a repeating interval. Cancel a triggered notification is equivalent to clear them.
+Cancelation of notifications is possible as long as they haven't been triggered or if they have a repeating interval. Cancel a triggered notification is equivalent to clear them.
 
 ## Semantic
 If you cancel a scheduled local notification, it will ...
