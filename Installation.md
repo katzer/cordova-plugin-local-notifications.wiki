@@ -36,7 +36,7 @@ Use the following command to remove the plugin from your project:
 cordova plugin rm de.appplant.cordova.plugin.local-notification
 ```
 
-## Dependencies
+### Dependencies
 - [org.apache.cordova.device][device_plugin] *(since v0.6.0)*
 
 Cordova does care about them if they are missing.
