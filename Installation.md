@@ -1,4 +1,5 @@
-The plugin can be installed via [Command-Line Interface][CLI]. Its also published on [PhoneGap Build][PGB] and Cordova's [Plugin Registry][CPR].
+The plugin can be installed via [Command-Line Interface][CLI].<br/>
+Its also published on [PhoneGap Build][PGB] and Cordova's [Plugin Registry][CPR].
 
 ## Local Environment
 Requires setup and maintenance of your mobile development environment and different toolchains for each platform provider. This pre-installation is necessary regardless of whether you do the majority of your work in the SDK or use the CLI for your build cycle.
