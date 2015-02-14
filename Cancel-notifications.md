@@ -49,3 +49,13 @@ cordova.plugins.notification.local.on("cancelall", function() {
     alert("canceled all");
 }, this);
 ```
+
+## Further Informations
+Use `getIds()` to find out which notifications have been already triggered or are scheduled and are available for canceling from the notification manager.
+
+The following example is equivalent to _cancelAll()_:
+```javascript
+cordova.plugins.notification.local.getIds(function(ids) {
+    notification.local.cancel(ids);
+}, cordova.plugins);
+```
