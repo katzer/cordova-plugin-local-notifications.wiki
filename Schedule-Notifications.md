@@ -99,7 +99,7 @@ cordova.plugins.notification.local.on("trigger", function(notification) {
 
 ## Further Informations
 
-Listen for the `click` event to get informed on what notification the user has taped. The event will also get fired after launch when the app was not running.
+Register for the `click` event to get informed on what notification the user has taped. The event will also get fired after launch when the app was not running.
 
 ```javascript
 cordova.plugins.notification.local.on("click", function(notification) {
