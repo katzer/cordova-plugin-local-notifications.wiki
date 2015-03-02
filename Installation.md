@@ -8,8 +8,11 @@ Use the following command to always use the latest version of the plugin:
 cordova plugin add https://github.com/katzer/cordova-plugin-local-notifications
 ```
 or to use an specific version:
-```
+```bash
+# Plugin Registry
 cordova plugin add de.appplant.cordova.plugin.local-notification@0.8.0
+# Github
+cordova plugin add https://github.com/katzer/cordova-plugin-local-notifications#0.8.0
 ```
 or to install a custom version use the optional _--searchpath_ flag:
 ```
