@@ -1,0 +1,1 @@
+[Kitchen Sink](https://github.com/katzer/cordova-plugin-local-notifications/tree/example)
