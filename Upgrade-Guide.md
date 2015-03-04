@@ -5,6 +5,7 @@ Version 0.8 is a complete rewrite of the plugin compared to version 0.7. Beside 
  - Windows Phone 8.1 will be added soon
 - New interfaces to ask for / register permissions required to schedule local notifications
  - `hasPermission()` and `registerPermission()`
+ - _schedule()_ will register the permission automatically and schedule the notification if granted.
 - New interface to update already scheduled|triggered notifications
  - `update()`
 - New interfaces to clear the notification center
