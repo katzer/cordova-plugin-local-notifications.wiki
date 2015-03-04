@@ -27,6 +27,11 @@ We are proud to announce our newest release version 0.8.x. Beside the hard work 
 
 Find out more informations [here][changelog].
 
+### How can I support you
+Your support is needed. Please send us a drop through the donation button at the bottom of the page.
+
+Thank you!
+
 
 [kitchensink]: https://github.com/katzer/cordova-plugin-local-notifications/tree/example
 [schedule]: https://github.com/katzer/cordova-plugin-local-notifications/wiki/04.-Scheduling
