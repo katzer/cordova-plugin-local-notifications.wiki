@@ -1,4 +1,4 @@
-## Welcome to the Local-Notification wiki!
+Welcome to the Local-Notification wiki!
 
 Here is right place to find all kind of informations about the local-notification plugin, it's API, examples and how to use.
 
