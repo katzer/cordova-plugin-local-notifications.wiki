@@ -62,6 +62,7 @@ All following - except the events - can still be used but their support will be 
 | json | Property | Renamed to `data` |
 | message | Property | Renamed to `text` |
 | repeat | Property | Renamed to `every`<br>Repeat intervals have also been renamed to `second`, `minute`, `hour`, `day`, `week`, `month` and `year` |
+| autoCancel | Property | Has been removed.<br>Non repeating local notification do auto cancel and repeating local notifications not. |
 
 #### Properties
 You can schedule local notifications with the deprecated properties. But if you query for the local notification, the new property name will be used.
