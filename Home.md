@@ -10,9 +10,9 @@ All wiki pages contain samples, but for a quick overview the sample section may 
 Find out more informations [here][samples].
 
 ### I want to get a deep overview
-The plugin supports scheduling notifications in various ways for Android and iOS with a single interface. It also allows you to update, clear or cancel them. There are different interfaces to query for notifications and a complete set of events to hook into the life cycle of notifications.
+The plugin supports scheduling local notifications in various ways for Android and iOS with a single interface. It also allows you to update, clear or cancel them. There are different interfaces to query for local notifications and a complete set of events to hook into the life cycle of local notifications.
 
-Find out more about how to schedule single, multiple, delayed or repeating notifications [here][schedule].<br>
+Find out more about how to schedule single, multiple, delayed or repeating local notifications [here][schedule].<br>
 Informations about events and listener can be found [here][events].
 
 To get a deep overview we recommend to read about all the topics in this wiki and try out the [Kitchen Sink App][kitchensink]

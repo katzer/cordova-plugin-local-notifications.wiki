@@ -6,21 +6,21 @@ Version 0.8 is a complete rewrite of the plugin compared to version 0.7. Beside 
 - New interfaces to ask for / register permissions required to schedule local notifications
  - `hasPermission()` and `registerPermission()`
  - _schedule()_ will register the permission automatically and schedule the notification if granted.
-- New interface to update already scheduled|triggered notifications
+- New interface to update already scheduled|triggered local notifications
  - `update()`
 - New interfaces to clear the notification center
  - `clear()` and `clearAll()`
-- New interfaces to query for notifications, their properties, their IDs and their existence depend on their state
+- New interfaces to query for local notifications, their properties, their IDs and their existence depend on their state
  - `isPresent()`, `isScheduled()`, `isTriggered()`
  - `getIds()`, `getAllIds()`, `getScheduledIds()`, `getTriggeredIds()`
  - `get()`, `getAll()`, `getScheduled()`, `getTriggered()`
-- Schedule multiple notifications at once
+- Schedule multiple local notifications at once
  - `schedule( [{...},{...}] )`
-- Update multiple notifications at once
+- Update multiple local notifications at once
  - `update( [{...},{...}] )`
-- Clear multiple notifications at once
+- Clear multiple local notifications at once
  - `clear( [1, 2] )`
-- Cancel multiple notifications at once
+- Cancel multiple local notifications at once
  - `cancel( [1, 2] )`
 - New URI format to specify sound and image resources
  - `http(s):` for remote resources _(Android)_
@@ -29,12 +29,12 @@ Version 0.8 is a complete rewrite of the plugin compared to version 0.7. Beside 
 - New events
  - `schedule`, `update`, `clear`, `clearall` and `cancelall`
 - Enhanced event informations
- - Listener will get called with the whole notification instead of only the ID
+ - Listener will get called with the local notification object instead of only the ID
 - Multiple listener for one event
  - `on(event, callback, scope)`
 - Unregister event listener
  - `un(event, callback)`
-- New Android specific notification properties
+- New Android specific properties
  - `led` properties
  - `sound` and `image` accepts remote resources
 - Callback function and scope for all interface methods
@@ -64,7 +64,7 @@ All following - except the events - can still be used but their support will be 
 | repeat | Property | Renamed to `every`<br>Repeat intervals have also been renamed to `second`, `minute`, `hour`, `day`, `week`, `month` and `year` |
 
 #### Properties
-You can schedule notifications with the deprecated properties. But if you query for the notification, the new property name will be used.
+You can schedule local notifications with the deprecated properties. But if you query for the local notification, the new property name will be used.
 ```javascript
 cordova.plugins.notification.local.schedule({ message:"Hello World" });
 
