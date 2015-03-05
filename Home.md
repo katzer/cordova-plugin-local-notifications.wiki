@@ -27,7 +27,7 @@ We are proud to announce our newest release version 0.8.x. Beside the hard work 
 
 Find out more informations [here][changelog].
 
-### How can I support you
+### How can I support the further development?
 Your support is needed. If you use the plugin please send us a drop through the donation button.
 
 Thank you!
